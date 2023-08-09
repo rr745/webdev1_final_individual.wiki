@@ -2,6 +2,7 @@ Landing Page:
 
 As a User, I want to be greeted with a concise introduction so I immediately understand whose portfolio I am viewing.
 As a User, I expect to see a clear call-to-action that guides me on where to navigate next.
+
 About Section:
 
 As a User, I want to learn more about the portfolio owner's background so I can relate their experiences to my needs.
